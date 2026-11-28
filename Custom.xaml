@@ -1,0 +1,54 @@
+﻿<!-- Modrinth 每日精选 - 由 GitHub Action 每 6 小时自动生成，数据来源 api.modrinth.com -->
+<local:MyCard Title="Modrinth 每日精选" Margin="0,0,0,15" CanSwap="False">
+    <StackPanel Margin="25,40,23,15">
+        <TextBlock TextWrapping="Wrap" Margin="0,0,0,6" Text="数据来自 Modrinth 下载量排行，每日自动更新。点击任意条目即可跳转对应页面下载。" />
+        <local:MyHint Theme="Blue" Text="Modrinth 是国际主流的 Mod / 资源包 / 光影平台，访问需要网络环境支持。&#xA;更新时间：2026-11-28 11:57" />
+        <TextBlock TextWrapping="Wrap" Margin="0,8,0,0" FontSize="11" Foreground="#888888" Text="生成时间：2026-11-28 11:57（北京时间）| 数据源：api.modrinth.com downloads 榜" />
+    </StackPanel>
+</local:MyCard>
+<local:MyCard Title="热门 Mod（当日趋势）" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="25,40,23,15">
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="https://cdn.modrinth.com/data/P7dR8mSH/icon.png" Title="Fabric API · modmuss50" Info="Lightweight and modular API providing common hooks and intercompatibilit… | 292M 次下载 | Fabric/库" EventType="打开网页" EventData="https://modrinth.com/mod/fabric-api" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="Sodium · jellysquid3" Info="A high-performance rendering engine replacement for Minecraft, which gre… | 257M 次下载 | Fabric/NeoForge/优化" EventType="打开网页" EventData="https://modrinth.com/mod/sodium" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="Iris Shaders · coderbot" Info="A modern shader pack loader for Minecraft intended to be compatible with… | 198M 次下载 | 装饰/Fabric/NeoForge" EventType="打开网页" EventData="https://modrinth.com/mod/iris" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="Entity Culling · tr7zw" Info="Using async path-tracing to hide Block-/Entities that are not visible | 193M 次下载 | Fabric/Forge/NeoForge" EventType="打开网页" EventData="https://modrinth.com/mod/entityculling" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="Cloth Config API · shedaniel" Info="Configuration Library for Minecraft Mods | 189M 次下载 | Fabric/Forge/库" EventType="打开网页" EventData="https://modrinth.com/mod/cloth-config" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="FerriteCore · malte0811" Info="Memory usage optimizations | 170M 次下载 | Fabric/Forge/NeoForge" EventType="打开网页" EventData="https://modrinth.com/mod/ferrite-core" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png" Title="Mod Menu · Prospector" Info="Adds a mod menu to view the list of mods you have installed. | 164M 次下载 | Fabric/Quilt/实用" EventType="打开网页" EventData="https://modrinth.com/mod/modmenu" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="Lithium · jellysquid3" Info="No-compromises game logic optimization mod, useful for both single-playe… | 147M 次下载 | Fabric/NeoForge/优化" EventType="打开网页" EventData="https://modrinth.com/mod/lithium" ToolTip="点击打开 Modrinth 页面" />
+    </StackPanel>
+</local:MyCard>
+<local:MyCard Title="热门资源包（当日趋势）" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="25,40,23,15">
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Fresh Animations · FreshLX" Info="Make your game like the trailers! Dynamic animated entities to freshen y… | 53M 次下载 | 原版风格" EventType="打开网页" EventData="https://modrinth.com/resourcepack/fresh-animations" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Translations for Sodium · robotkoer" Info="Unofficial translations for the Sodium Minecraft mod | 23M 次下载 | 实用" EventType="打开网页" EventData="https://modrinth.com/resourcepack/translations-for-sodium" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Motschen&#x27;s Better Leaves · Motschen" Info="Improves the appearance of leaves with high mod compatibility and perfor… | 22M 次下载 | 写实/原版风格" EventType="打开网页" EventData="https://modrinth.com/resourcepack/better-leaves" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Chat Reporting Helper · robotkoer" Info="Adjusts game phrases to explain the player reporting functionality in a … | 18M 次下载 | 写实/简约" EventType="打开网页" EventData="https://modrinth.com/resourcepack/chat-reporting-helper" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" Title="Low On Fire · Haikis" Info="Low fire on your screen! Vanilla Friendly | 18M 次下载 | 16x/实用" EventType="打开网页" EventData="https://modrinth.com/resourcepack/low-on-fire" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Fresh Moves · IthanMendoza" Info="This is EMF Player Animation resource pack. Gives fancy animations to th… | 15M 次下载 | 16x/装备" EventType="打开网页" EventData="https://modrinth.com/resourcepack/tras-fresh-player" ToolTip="点击打开 Modrinth 页面" />
+    </StackPanel>
+</local:MyCard>
+<local:MyCard Title="热门光影（当日趋势）" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="25,40,23,15">
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/RedstoneLampOn.png" Title="Complementary Shaders - Reimagined · EminGT" Info="Preserving the elements of Minecraft with exceptional quality, detail, a… | 74M 次下载 | 原版风格" EventType="打开网页" EventData="https://modrinth.com/shader/complementary-reimagined" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/RedstoneLampOn.png" Title="Complementary Shaders - Unbound · EminGT" Info="Transforming the visuals of Minecraft with exceptional quality, detail, … | 48M 次下载 | 幻想" EventType="打开网页" EventData="https://modrinth.com/shader/complementary-unbound" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/RedstoneLampOn.png" Title="BSL Shaders · CaptTatsu" Info="Shaderpack for Minecraft: Java Edition. It&#x27;s bright, colorful, and disti… | 32M 次下载 | 卡通/低" EventType="打开网页" EventData="https://modrinth.com/shader/bsl-shaders" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/RedstoneLampOn.png" Title="Photon Shaders · sixthsurge" Info="A gameplay-focused shader pack with a semi-realistic style | 29M 次下载 | 半写实" EventType="打开网页" EventData="https://modrinth.com/shader/photon-shader" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/RedstoneLampOn.png" Title="Solas Shader · Septonious" Info="A modern fantasy stylized shaderpack with colored lighting and stunning … | 19M 次下载 | 幻想/PBR" EventType="打开网页" EventData="https://modrinth.com/shader/solas-shader" ToolTip="点击打开 Modrinth 页面" />
+    </StackPanel>
+</local:MyCard>
+<local:MyCard Title="快捷入口" Margin="0,0,0,15" CanSwap="False">
+    <StackPanel Margin="25,40,23,15">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="1*" />
+            </Grid.ColumnDefinitions>
+            <local:MyButton Grid.Column="0" Margin="0,0,8,0" Height="35" ColorType="Highlight" Text="打开 Modrinth" EventType="打开网页" EventData="https://modrinth.com/" />
+            <local:MyButton Grid.Column="1" Margin="0,0,8,0" Height="35" Text="浏览 Mod" EventType="打开网页" EventData="https://modrinth.com/mods" />
+            <local:MyButton Grid.Column="2" Height="35" Text="浏览光影" EventType="打开网页" EventData="https://modrinth.com/shaders" />
+        </Grid>
+        <TextBlock TextWrapping="Wrap" Margin="0,10,0,0" FontSize="11" Foreground="#888888" Text="主页投稿项目 | 若条目未显示图标或内容为空，可能是网络环境暂时无法访问 Modrinth，稍后重试即可" />
+    </StackPanel>
+</local:MyCard>
