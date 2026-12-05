@@ -2,8 +2,8 @@
 <local:MyCard Title="Modrinth 每日精选" Margin="0,0,0,15" CanSwap="False">
     <StackPanel Margin="25,40,23,15">
         <TextBlock TextWrapping="Wrap" Margin="0,0,0,6" Text="数据来自 Modrinth 下载量排行，每日自动更新。点击任意条目即可跳转对应页面下载。" />
-        <local:MyHint Theme="Blue" Text="Modrinth 是国际主流的 Mod / 资源包 / 光影平台，访问需要网络环境支持。&#xA;更新时间：2026-12-05 14:12" />
-        <TextBlock TextWrapping="Wrap" Margin="0,8,0,0" FontSize="11" Foreground="#888888" Text="生成时间：2026-12-05 14:12（北京时间）| 数据源：api.modrinth.com downloads 榜" />
+        <local:MyHint Theme="Blue" Text="Modrinth 是国际主流的 Mod / 资源包 / 光影平台，访问需要网络环境支持。&#xA;更新时间：2026-12-06 03:54" />
+        <TextBlock TextWrapping="Wrap" Margin="0,8,0,0" FontSize="11" Foreground="#888888" Text="生成时间：2026-12-06 03:54（北京时间）| 数据源：api.modrinth.com downloads 榜" />
     </StackPanel>
 </local:MyCard>
 <local:MyCard Title="热门 Mod（当日趋势）" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
@@ -21,7 +21,7 @@
 <local:MyCard Title="热门资源包（当日趋势）" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="25,40,23,15">
         <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Fresh Animations · FreshLX" Info="Make your game like the trailers! Dynamic animated entities to freshen y… | 53M 次下载 | 原版风格" EventType="打开网页" EventData="https://modrinth.com/resourcepack/fresh-animations" ToolTip="点击打开 Modrinth 页面" />
-        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Translations for Sodium · robotkoer" Info="Unofficial translations for the Sodium Minecraft mod | 23M 次下载 | 实用" EventType="打开网页" EventData="https://modrinth.com/resourcepack/translations-for-sodium" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Translations for Sodium · robotkoer" Info="Unofficial translations for the Sodium Minecraft mod | 24M 次下载 | 实用" EventType="打开网页" EventData="https://modrinth.com/resourcepack/translations-for-sodium" ToolTip="点击打开 Modrinth 页面" />
         <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Motschen&#x27;s Better Leaves · Motschen" Info="Improves the appearance of leaves with high mod compatibility and perfor… | 22M 次下载 | 写实/原版风格" EventType="打开网页" EventData="https://modrinth.com/resourcepack/better-leaves" ToolTip="点击打开 Modrinth 页面" />
         <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/GoldBlock.png" Title="Chat Reporting Helper · robotkoer" Info="Adjusts game phrases to explain the player reporting functionality in a … | 18M 次下载 | 写实/简约" EventType="打开网页" EventData="https://modrinth.com/resourcepack/chat-reporting-helper" ToolTip="点击打开 Modrinth 页面" />
         <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="https://cdn.modrinth.com/data/RRxvWKNC/06a7e7691a6da41798c255108a8563d7ffea171d.png" Title="Low On Fire · Haikis" Info="Low fire on your screen! Vanilla Friendly | 18M 次下载 | 16x/实用" EventType="打开网页" EventData="https://modrinth.com/resourcepack/low-on-fire" ToolTip="点击打开 Modrinth 页面" />
