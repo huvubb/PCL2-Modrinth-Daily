@@ -2,8 +2,8 @@
 <local:MyCard Title="Modrinth 每日精选" Margin="0,0,0,15" CanSwap="False">
     <StackPanel Margin="25,40,23,15">
         <TextBlock TextWrapping="Wrap" Margin="0,0,0,6" Text="数据来自 Modrinth 下载量排行，每日自动更新。点击任意条目即可跳转对应页面下载。" />
-        <local:MyHint Theme="Blue" Text="Modrinth 是国际主流的 Mod / 资源包 / 光影平台，访问需要网络环境支持。&#xA;更新时间：2026-12-06 13:57" />
-        <TextBlock TextWrapping="Wrap" Margin="0,8,0,0" FontSize="11" Foreground="#888888" Text="生成时间：2026-12-06 13:57（北京时间）| 数据源：api.modrinth.com downloads 榜" />
+        <local:MyHint Theme="Blue" Text="Modrinth 是国际主流的 Mod / 资源包 / 光影平台，访问需要网络环境支持。&#xA;更新时间：2026-12-06 23:27" />
+        <TextBlock TextWrapping="Wrap" Margin="0,8,0,0" FontSize="11" Foreground="#888888" Text="生成时间：2026-12-06 23:27（北京时间）| 数据源：api.modrinth.com downloads 榜" />
     </StackPanel>
 </local:MyCard>
 <local:MyCard Title="热门 Mod（当日趋势）" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
@@ -15,7 +15,7 @@
         <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="Cloth Config API · shedaniel" Info="Configuration Library for Minecraft Mods | 191M 次下载 | Fabric/Forge/库" EventType="打开网页" EventData="https://modrinth.com/mod/cloth-config" ToolTip="点击打开 Modrinth 页面" />
         <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="FerriteCore · malte0811" Info="Memory usage optimizations | 172M 次下载 | Fabric/Forge/NeoForge" EventType="打开网页" EventData="https://modrinth.com/mod/ferrite-core" ToolTip="点击打开 Modrinth 页面" />
         <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png" Title="Mod Menu · Prospector" Info="Adds a mod menu to view the list of mods you have installed. | 166M 次下载 | Fabric/Quilt/实用" EventType="打开网页" EventData="https://modrinth.com/mod/modmenu" ToolTip="点击打开 Modrinth 页面" />
-        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="Lithium · jellysquid3" Info="No-compromises game logic optimization mod, useful for both single-playe… | 148M 次下载 | Fabric/NeoForge/优化" EventType="打开网页" EventData="https://modrinth.com/mod/lithium" ToolTip="点击打开 Modrinth 页面" />
+        <local:MyListItem Margin="-5,2,-5,8" Type="Clickable" Logo="pack://application:,,,/images/Blocks/Grass.png" Title="Lithium · jellysquid3" Info="No-compromises game logic optimization mod, useful for both single-playe… | 149M 次下载 | Fabric/NeoForge/优化" EventType="打开网页" EventData="https://modrinth.com/mod/lithium" ToolTip="点击打开 Modrinth 页面" />
     </StackPanel>
 </local:MyCard>
 <local:MyCard Title="热门资源包（当日趋势）" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
